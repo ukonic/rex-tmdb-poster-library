@@ -1,7 +1,15 @@
 {
   "name": "TMDB 最新热门影视海报库",
-  "description": "由 TMDB 数据自动生成，共 5000 个海报（电影2000部、电视剧1500部、动漫1000部、综艺500部）；按上映/首播日期由新到旧排列，中文名称优先；更新日期 2026-11-23。This product uses the TMDB API but is not endorsed or certified by TMDB.",
+  "description": "由 TMDB 数据自动生成，共 5000 个海报（电影2000部、电视剧1500部、动漫1000部、综艺500部）；按上映/首播日期由新到旧排列，中文名称优先；更新日期 2026-11-30。This product uses the TMDB API but is not endorsed or certified by TMDB.",
   "icons": [
+    {
+      "name": "童话继姐妹",
+      "url": "https://image.tmdb.org/t/p/w500/1cjypoWJTQSjgxL1v8RdSQ4Y6rc.jpg"
+    },
+    {
+      "name": "守护你，遇见爱",
+      "url": "https://image.tmdb.org/t/p/w500/kyjjzPqMVlGo2BggtyetZgGBRkw.jpg"
+    },
     {
       "name": "饥饿游戏：收获日出",
       "url": "https://image.tmdb.org/t/p/w500/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg"
@@ -13,6 +21,10 @@
     {
       "name": "寒夜怪谈",
       "url": "https://image.tmdb.org/t/p/w500/gphvlHoe0lAmVVK0lpyhlnFTZl4.jpg"
+    },
+    {
+      "name": "我演洛奇",
+      "url": "https://image.tmdb.org/t/p/w500/eJ8jflQBJsThPkrgOfIgenMKlkf.jpg"
     },
     {
       "name": "哥斯拉-0.0",
@@ -35,11 +47,15 @@
       "url": "https://image.tmdb.org/t/p/w500/w3YJx1PPPC6aiVKusxfc9QA0uYS.jpg"
     },
     {
+      "name": "蚊子杯：最后一役",
+      "url": "https://image.tmdb.org/t/p/w500/kfZDwTHtUkJ4J7nlGZkXl2HZejA.jpg"
+    },
+    {
       "name": "猫鼬",
       "url": "https://image.tmdb.org/t/p/w500/m1vBxr5hLklqgMZQogEEsexzyEQ.jpg"
     },
     {
-      "name": "假戏真做：狂飙",
+      "name": "假面恋人：换档追爱",
       "url": "https://image.tmdb.org/t/p/w500/ku5BbvRPc7ua9Jfcrmei3ECNgub.jpg"
     },
     {
@@ -51,16 +67,16 @@
       "url": "https://image.tmdb.org/t/p/w500/xMjlcgAoz79h4JAgksle7eTI1Zp.jpg"
     },
     {
-      "name": "泥面人",
-      "url": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg"
-    },
-    {
       "name": "荒野丛林",
       "url": "https://image.tmdb.org/t/p/w500/z5MMAxbQO2nCvBU8BqHgoY1zKdD.jpg"
     },
     {
+      "name": "泥面人",
+      "url": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg"
+    },
+    {
       "name": "一切如你所见",
-      "url": "https://image.tmdb.org/t/p/w500/q4CtRHbuYTY1onZXyRPujgd9NMh.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg"
     },
     {
       "name": "偷天父子兵",
@@ -127,6 +143,10 @@
       "url": "https://image.tmdb.org/t/p/w500/oSdSbEXVumkwYst9kwT4CL1b57R.jpg"
     },
     {
+      "name": "为了你的母亲",
+      "url": "https://image.tmdb.org/t/p/w500/cg7D3Qkc3iI4yot93LKBs76INok.jpg"
+    },
+    {
       "name": "黑球",
       "url": "https://image.tmdb.org/t/p/w500/iog65w1sTbRNtv3K2nuUjlRpuAR.jpg"
     },
@@ -139,8 +159,16 @@
       "url": "https://image.tmdb.org/t/p/w500/2FKIwuM59SvqpkSZ0nfAdvDuT3S.jpg"
     },
     {
+      "name": "可能的爱",
+      "url": "https://image.tmdb.org/t/p/w500/7hEGIiIRdtFYA11fKPY1Kz8CpyI.jpg"
+    },
+    {
       "name": "黄金时段",
       "url": "https://image.tmdb.org/t/p/w500/6rjSYr7NoSWKwzSZbuHogNXgF1O.jpg"
+    },
+    {
+      "name": "野兽之心",
+      "url": "https://image.tmdb.org/t/p/w500/k1nznc9xTRkRq0BNu7qOXE3NSlU.jpg"
     },
     {
       "name": "爱情假说",
@@ -151,12 +179,12 @@
       "url": "https://image.tmdb.org/t/p/w500/qIJQIHYFR6c0mqwjG0Wgs1cdbSf.jpg"
     },
     {
-      "name": "野兽之心",
-      "url": "https://image.tmdb.org/t/p/w500/k1nznc9xTRkRq0BNu7qOXE3NSlU.jpg"
-    },
-    {
       "name": "你和我：与世界为敌",
       "url": "https://image.tmdb.org/t/p/w500/j801na4Sf6DrZPL5Ba1vUZo5OFN.jpg"
+    },
+    {
+      "name": "最佳舞伴",
+      "url": "https://image.tmdb.org/t/p/w500/gflpW1CDJjX2qG48E9uadNGkOip.jpg"
     },
     {
       "name": "监狱雄心",
@@ -168,7 +196,11 @@
     },
     {
       "name": "忘却之岛",
-      "url": "https://image.tmdb.org/t/p/w500/2O3b5ey8xITyzz5KuaaRTj6bONx.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/uSFWzP6gIzqWJUCZLgVAVhtyfYW.jpg"
+    },
+    {
+      "name": "拨乱行动",
+      "url": "https://image.tmdb.org/t/p/w500/noGrxxPWZsWcJ19kRsEEawfFnEl.jpg"
     },
     {
       "name": "害群之马",
@@ -244,7 +276,7 @@
     },
     {
       "name": "考古奇兵4：木乃伊神灯",
-      "url": "https://image.tmdb.org/t/p/w500/71G1b8bqa7gzP9yU7q2fgNf2t0D.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/h1o41jo5iNvuyQLw5m1ZWGXJ9bj.jpg"
     },
     {
       "name": "蝙蝠侠：骑士陨落",
@@ -359,8 +391,8 @@
       "url": "https://image.tmdb.org/t/p/w500/dNtojaHKYIbIVfhuLBZTF0KcbW.jpg"
     },
     {
-      "name": "De la Comédie-Française",
-      "url": "https://image.tmdb.org/t/p/w500/3ykToOKrgIlKBOkxpRscXNAkzET.jpg"
+      "name": "法兰西喜剧院",
+      "url": "https://image.tmdb.org/t/p/w500/tmfj0vwLuFRPeyGXWAYCyZ2zxHQ.jpg"
     },
     {
       "name": "暗影伊莉丝",
@@ -984,7 +1016,7 @@
     },
     {
       "name": "太平间助手",
-      "url": "https://image.tmdb.org/t/p/w500/72AoFPC5TY4DfJwXXS9rPwPeReD.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/rDYlIZn4NBtInpPUsSsU9FA1gp2.jpg"
     },
     {
       "name": "团战之夜",
@@ -1036,7 +1068,7 @@
     },
     {
       "name": "陌生人：第三章",
-      "url": "https://image.tmdb.org/t/p/w500/4OA8SW1XQhMQz2wOgmUAt3Ba49W.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/4YxiLJ4V1qaMqdjcDcgCn7WX9zJ.jpg"
     },
     {
       "name": "长尾豹历险记",
@@ -1427,6 +1459,10 @@
       "url": "https://image.tmdb.org/t/p/w500/9OCiB2bA6EkX7SXDUvjmG8xt1xZ.jpg"
     },
     {
+      "name": "追凶游戏",
+      "url": "https://image.tmdb.org/t/p/w500/AsvgohgYkRxYNWt5ovOth6x57Vm.jpg"
+    },
+    {
       "name": "莎拉的石油",
       "url": "https://image.tmdb.org/t/p/w500/pO78Bs6HpB1YfakKNIH6dUSsLiD.jpg"
     },
@@ -1711,6 +1747,10 @@
       "url": "https://image.tmdb.org/t/p/w500/cPEfTYJj6GHwj9pwH1i1nbDTnD2.jpg"
     },
     {
+      "name": "魔鬼在人间",
+      "url": "https://image.tmdb.org/t/p/w500/6yTmqtYlQxJv3bkpoFm5VeLHpdj.jpg"
+    },
+    {
       "name": "平原上的迷途",
       "url": "https://image.tmdb.org/t/p/w500/oxKw1UkPojpYoreMkjqCqjZ1dyG.jpg"
     },
@@ -1809,6 +1849,10 @@
     {
       "name": "达洛维",
       "url": "https://image.tmdb.org/t/p/w500/9Wi4OwJ3pPnXxdUx7nVO4eFKwiZ.jpg"
+    },
+    {
+      "name": "尼诺",
+      "url": "https://image.tmdb.org/t/p/w500/2eyiej0HMvjuv7l0sdPfriEZG7A.jpg"
     },
     {
       "name": "绮梦之旅",
@@ -1992,7 +2036,7 @@
     },
     {
       "name": "余烬夺宝",
-      "url": "https://image.tmdb.org/t/p/w500/xR0IhVBjbNU34b8erhJCgRbjXo3.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/fSXZFZVfJmC2v0TkW711QD5o76N.jpg"
     },
     {
       "name": "一路走向你",
@@ -2507,7 +2551,7 @@
       "url": "https://image.tmdb.org/t/p/w500/5aXoQYwaQ7JJVUWclHAEXJgiS2M.jpg"
     },
     {
-      "name": "雷霆特攻队",
+      "name": "雷霆特攻队*",
       "url": "https://image.tmdb.org/t/p/w500/5Ae62mex6WuHueuFuEh1WIuaT5I.jpg"
     },
     {
@@ -2637,6 +2681,10 @@
     {
       "name": "我的世界大电影",
       "url": "https://image.tmdb.org/t/p/w500/otQo3B6uiUIlQ2OGsCgwG56tPA2.jpg"
+    },
+    {
+      "name": "假死",
+      "url": "https://image.tmdb.org/t/p/w500/ixWeYfvXT9AbfM0QPb9kwbVLbLV.jpg"
     },
     {
       "name": "怪兽8号 第一季 总集篇",
@@ -2999,6 +3047,10 @@
       "url": "https://image.tmdb.org/t/p/w500/oogmlZekRCHP0JDhHKDZIyDIfpP.jpg"
     },
     {
+      "name": "继承",
+      "url": "https://image.tmdb.org/t/p/w500/aZGpn6GTtLFkkJ0LmeHtifL1Jw8.jpg"
+    },
+    {
       "name": "黑修女们",
       "url": "https://image.tmdb.org/t/p/w500/yMLABwCrY9uXm21rf8qHDBpaGby.jpg"
     },
@@ -3093,6 +3145,10 @@
     {
       "name": "救命行动",
       "url": "https://image.tmdb.org/t/p/w500/6SpUwJ1MZdbSaHRpOsMVQzBcwua.jpg"
+    },
+    {
+      "name": "奇科·本托和神奇的番石榴树",
+      "url": "https://image.tmdb.org/t/p/w500/a5AuXy70HjNy7RJexXwNpoBGkg0.jpg"
     },
     {
       "name": "贼巢2：绝密战境",
@@ -3328,7 +3384,7 @@
     },
     {
       "name": "凯多湖的消失",
-      "url": "https://image.tmdb.org/t/p/w500/nhCcEQrIGrSehOi3ABUepRpi4Vt.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/n3csIcyraENo5B6Tq8OckCp15MV.jpg"
     },
     {
       "name": "我瞒的圣诞",
@@ -4459,6 +4515,10 @@
       "url": "https://image.tmdb.org/t/p/w500/f7OqYs7eUdQbvd10iQt4u4tnlWP.jpg"
     },
     {
+      "name": "此刻降临",
+      "url": "https://image.tmdb.org/t/p/w500/w3xJNhW5ZYuK3BySbsJiGDmKEiV.jpg"
+    },
+    {
       "name": "头号女毒枭",
       "url": "https://image.tmdb.org/t/p/w500/6AudHRoNCQ7jpNxhX5HllV97Ol.jpg"
     },
@@ -4544,7 +4604,7 @@
     },
     {
       "name": "绝地战警：生死与共",
-      "url": "https://image.tmdb.org/t/p/w500/mCYBz9Rk62sRkaqqoMoNGmxmMWl.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/opgJoghWRUG2gAe3PtviKE0jFp.jpg"
     },
     {
       "name": "争产夺命一家亲",
@@ -5515,6 +5575,10 @@
       "url": "https://image.tmdb.org/t/p/w500/lI1I0kKu7DwUwYL8mo0VvvXMyjC.jpg"
     },
     {
+      "name": "刀刃的边缘",
+      "url": "https://image.tmdb.org/t/p/w500/fyP6qpVxd4d5naAPF0HIcbXGSXz.jpg"
+    },
+    {
       "name": "爱丽丝梦游邪境",
       "url": "https://image.tmdb.org/t/p/w500/5XJGvr8g9jkmN6KUIOQOj2iE6K4.jpg"
     },
@@ -5700,7 +5764,7 @@
     },
     {
       "name": "飞鸭向前冲",
-      "url": "https://image.tmdb.org/t/p/w500/zbEaRMq7A61PHtkYq4ONazMMXQ9.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/feFMikYDJe999qKZSTpXe6cVZbs.jpg"
     },
     {
       "name": "刹那间",
@@ -5835,6 +5899,10 @@
       "url": "https://image.tmdb.org/t/p/w500/tbzjtltoifyNn2EMzvQLFavx0qu.jpg"
     },
     {
+      "name": "再无可失",
+      "url": "https://image.tmdb.org/t/p/w500/cOaqlu0R6QSzNF9zG1nMplOP4yd.jpg"
+    },
+    {
       "name": "前任与圣诞",
       "url": "https://image.tmdb.org/t/p/w500/4WfzdlUXUAd1QA6xmbbNH89Kgbo.jpg"
     },
@@ -5856,7 +5924,7 @@
     },
     {
       "name": "感恩节",
-      "url": "https://image.tmdb.org/t/p/w500/evwuiBGJXRc2IiJUBixcDQ0eToT.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/lbDhnTPEDy6knJP0Ca9h4SFUJju.jpg"
     },
     {
       "name": "狂奔向圣诞",
@@ -6005,6 +6073,10 @@
     {
       "name": "指挥官",
       "url": "https://image.tmdb.org/t/p/w500/gx7I64c46380zpRX66EsdL7Ga9x.jpg"
+    },
+    {
+      "name": "荒野之河",
+      "url": "https://image.tmdb.org/t/p/w500/bAKCbByXeZ9UyFKIR04ry4fCQX3.jpg"
     },
     {
       "name": "南方公园：加入潘德宇宙",
@@ -6948,7 +7020,7 @@
     },
     {
       "name": "冒险兄弟：狒狒之心的鲜血光芒四射",
-      "url": "https://image.tmdb.org/t/p/w500/u3ZgJfyBpTox5U7RfhCDIXlHnO4.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/lLXFw6ZylfMf8pKAzAmVc3qDaPW.jpg"
     },
     {
       "name": "在金星重逢",
@@ -7028,7 +7100,7 @@
     },
     {
       "name": "交换家庭",
-      "url": "https://image.tmdb.org/t/p/w500/vTQIqlxUkOuyf2UKhlM2OUaFGKz.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/xVTbKjqVzvxjLfWY2IIEsWIGuzv.jpg"
     },
     {
       "name": "碟中谍7：致命清算（上）",
@@ -7931,76 +8003,16 @@
       "url": "https://image.tmdb.org/t/p/w500/a6JHz23BOfbzWxL5JsrBWQHqMuh.jpg"
     },
     {
-      "name": "逃出白垩纪",
-      "url": "https://image.tmdb.org/t/p/w500/icmgy2BjextzKIXkqpW8Op0eMOy.jpg"
+      "name": "Blade Runner 2099",
+      "url": "https://image.tmdb.org/t/p/w500/q3n6nEjq433I1OE64ZYkAvCqlKO.jpg"
     },
     {
-      "name": "若虫：森林之歌",
-      "url": "https://image.tmdb.org/t/p/w500/5ELbK0xffYuVtTlxJGRY2wViglM.jpg"
+      "name": "Valentín: La muerte del Gallo de Oro",
+      "url": "https://image.tmdb.org/t/p/w500/3g4YJsWrUZ5tB3F3g99pcPHCCIX.jpg"
     },
     {
-      "name": "今夜与我同眠",
-      "url": "https://image.tmdb.org/t/p/w500/eAm55DC4e72sP3Ovk2OiP40lcw.jpg"
-    },
-    {
-      "name": "小胜利",
-      "url": "https://image.tmdb.org/t/p/w500/7abkBKQ65ktmLus53D8d9BVEDvp.jpg"
-    },
-    {
-      "name": "工会成员",
-      "url": "https://image.tmdb.org/t/p/w500/kb6zyzLH5SOThbEyqc8O8esiBmR.jpg"
-    },
-    {
-      "name": "奎迪3",
-      "url": "https://image.tmdb.org/t/p/w500/txYeWNWBYbyO34gm6AvU9deS7ha.jpg"
-    },
-    {
-      "name": "伏击",
-      "url": "https://image.tmdb.org/t/p/w500/i3o2B5dOHLiEBcNKMTpJmZ0Jteb.jpg"
-    },
-    {
-      "name": "我的罪行",
-      "url": "https://image.tmdb.org/t/p/w500/A1ABwrOmR9rRBOBKfUsYKYpOhDd.jpg"
-    },
-    {
-      "name": "刺客俱乐部",
-      "url": "https://image.tmdb.org/t/p/w500/gWzMv3uNnbI2kw3ch6CkCckNlIb.jpg"
-    },
-    {
-      "name": "我们有鬼啦",
-      "url": "https://image.tmdb.org/t/p/w500/cn85NKSimu8ezdUKuLYsIHX8sSy.jpg"
-    },
-    {
-      "name": "伊拉蒂",
-      "url": "https://image.tmdb.org/t/p/w500/tuX9qBWmNEm2Mx4uEeZBl6Vntvc.jpg"
-    },
-    {
-      "name": "路德：落日之殇",
-      "url": "https://image.tmdb.org/t/p/w500/kflSEXUrp0sYIVeaS3tMWvY9Ouo.jpg"
-    },
-    {
-      "name": "千寻小姐",
-      "url": "https://image.tmdb.org/t/p/w500/aF0CmJl2rP7MvKxgNzKdKOk03rJ.jpg"
-    },
-    {
-      "name": "Romantiche",
-      "url": "https://image.tmdb.org/t/p/w500/4gr2GuuIYHbplKTX16HZph8Djoi.jpg"
-    },
-    {
-      "name": "耶稣革命",
-      "url": "https://image.tmdb.org/t/p/w500/p55y7FnPJRqQudEx9vRXdWtEhCN.jpg"
-    },
-    {
-      "name": "动作巨星",
-      "url": "https://image.tmdb.org/t/p/w500/ppzYet1HHbNUICRaY1HaZfjrk9Z.jpg"
-    },
-    {
-      "name": "Les Choses simples",
-      "url": "https://image.tmdb.org/t/p/w500/70GmOX3yhKETP4KzXmeH3OQOQ0h.jpg"
-    },
-    {
-      "name": "不再欺骗",
-      "url": "https://image.tmdb.org/t/p/w500/ziLPt46UUYpSWZH11PsyhjbiPHT.jpg"
+      "name": "扯淡电影史",
+      "url": "https://image.tmdb.org/t/p/w500/ibIQM9AsDrOqSUSLdPDiSU5ah96.jpg"
     },
     {
       "name": "12 12 12",
@@ -8029,6 +8041,10 @@
     {
       "name": "夜曲（2026 · 电视剧）",
       "url": "https://image.tmdb.org/t/p/w500/mHlARApb69J39NfmqKHseOghFJO.jpg"
+    },
+    {
+      "name": "雅嘎疑云",
+      "url": "https://image.tmdb.org/t/p/w500/9nXYkXfEsMQoCxEpZ0d15qWWKAq.jpg"
     },
     {
       "name": "我的有罪之人",
@@ -8084,7 +8100,7 @@
     },
     {
       "name": "杀死杰姬",
-      "url": "https://image.tmdb.org/t/p/w500/3tjZspkqquE24iK1rc0nvnJwdEZ.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/r9ErGCz4UZqamF5u4kiEX4THsDd.jpg"
     },
     {
       "name": "乌鸦学园",
@@ -8319,6 +8335,10 @@
       "url": "https://image.tmdb.org/t/p/w500/qhQDBIuzNHru06O3q3Q9IC0Nam3.jpg"
     },
     {
+      "name": "生活、拉里与不快乐的追求：一部美国史",
+      "url": "https://image.tmdb.org/t/p/w500/eA8lwlHAuFQrZzek25xgGZCgImu.jpg"
+    },
+    {
       "name": "末行手记",
       "url": "https://image.tmdb.org/t/p/w500/e8GGUacMjy50RsucgXk0oPHZsL.jpg"
     },
@@ -8496,7 +8516,7 @@
     },
     {
       "name": "特勤局",
-      "url": "https://image.tmdb.org/t/p/w500/xfMN8liyfR06b4yRg8bkZMV9KTQ.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/f7tksyddK3VvismfoWCwpXPqz0x.jpg"
     },
     {
       "name": "隐秘的监察",
@@ -9296,7 +9316,7 @@
     },
     {
       "name": "你和其余的一切",
-      "url": "https://image.tmdb.org/t/p/w500/dp5S3Q34J5C5mpuZ45WDdmcO5ng.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/mKelTvIbiGBzkHYfWqq6cfXtEgG.jpg"
     },
     {
       "name": "赴山海",
@@ -9472,7 +9492,7 @@
     },
     {
       "name": "狩猎娇妻",
-      "url": "https://image.tmdb.org/t/p/w500/knR0tDKgFwsUMxe0MqZSWQYhwpL.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/8gRqvSL011aAODoKv3WHpKl5KR0.jpg"
     },
     {
       "name": "荒境狂途",
@@ -9885,6 +9905,10 @@
     {
       "name": "属于我们的城市",
       "url": "https://image.tmdb.org/t/p/w500/xyCxvPCv9m3pRuQCDRtMO4ObUJB.jpg"
+    },
+    {
+      "name": "Con esa misma mirada",
+      "url": "https://image.tmdb.org/t/p/w500/a8jycD9AJgbm1jtVZoQgQpzvkQx.jpg"
     },
     {
       "name": "Sconfort Zone",
@@ -10652,7 +10676,7 @@
     },
     {
       "name": "正年",
-      "url": "https://image.tmdb.org/t/p/w500/nS6ZYLplw0nK9QR60ztnNF2nXwh.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/1rwKQ9Bhsbu5PoFmRZwu9oSAkNy.jpg"
     },
     {
       "name": "Hanno ucciso l'Uomo Ragno - La leggendaria storia degli 883",
@@ -10672,7 +10696,7 @@
     },
     {
       "name": "甜豌豆",
-      "url": "https://image.tmdb.org/t/p/w500/feoDYCy0AUD031gLqBmA9gC4pw1.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/8yH87Z3BVToXldt7hSFnnJVu6Fv.jpg"
     },
     {
       "name": "堡垒：戴安娜",
@@ -11132,7 +11156,7 @@
     },
     {
       "name": "墨雨云间",
-      "url": "https://image.tmdb.org/t/p/w500/pag1eUvkMOUgT6UCOCgLr1Ibo8U.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/7F7QtD6G3SiUkw01gGemvOakEUg.jpg"
     },
     {
       "name": "不再沉默",
@@ -11164,7 +11188,7 @@
     },
     {
       "name": "谁杀了他",
-      "url": "https://image.tmdb.org/t/p/w500/xaMseiltHdm6kd09nfqRhASC3jG.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/lcJZPICN9kPmctTOSloMZjQg0gH.jpg"
     },
     {
       "name": "El extraño retorno de Diana Salazar",
@@ -11796,7 +11820,7 @@
     },
     {
       "name": "Percy Jackson and the Olympians",
-      "url": "https://image.tmdb.org/t/p/w500/lV4wuzl0XRbUwJsbJPErlgmc3pw.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/2mOn8iHzENWnd50U2JupruQfkfX.jpg"
     },
     {
       "name": "死期将至",
@@ -11929,6 +11953,10 @@
     {
       "name": "布朗车队：一级方程式传奇",
       "url": "https://image.tmdb.org/t/p/w500/jfSlUJ7X0AYUhZJNeAVt3cV65zq.jpg"
+    },
+    {
+      "name": "朦胧寻踪",
+      "url": "https://image.tmdb.org/t/p/w500/unscoHa5v9wIO9PjxCFXOmDb4cA.jpg"
     },
     {
       "name": "缄默译者",
@@ -12807,6 +12835,10 @@
       "url": "https://image.tmdb.org/t/p/w500/85tCkcboT4LpzTmA9AUYJnb2Vb6.jpg"
     },
     {
+      "name": "北岸疑云",
+      "url": "https://image.tmdb.org/t/p/w500/8EwbJS9G5utrEspbIeaXk0l5QVn.jpg"
+    },
+    {
       "name": "失踪调查组：生死未卜",
       "url": "https://image.tmdb.org/t/p/w500/dge3o5lvuHGpV7Y4MTksMw6Ejrc.jpg"
     },
@@ -12888,7 +12920,7 @@
     },
     {
       "name": "堡垒",
-      "url": "https://image.tmdb.org/t/p/w500/bfpVJ8DmmipeKPoILZmY7dLs7x2.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/r0SsorV1O503hjcMqpWzTdO8esz.jpg"
     },
     {
       "name": "音乐之后的爱",
@@ -13971,38 +14003,6 @@
       "url": "https://image.tmdb.org/t/p/w500/uLNO1984DuVV6KQILWObCfd4Ro6.jpg"
     },
     {
-      "name": "魔鬼时刻",
-      "url": "https://image.tmdb.org/t/p/w500/uitIoKHvNcWubrRzwsYqDvlxWT8.jpg"
-    },
-    {
-      "name": "假面骑士BLACK SUN",
-      "url": "https://image.tmdb.org/t/p/w500/euD7DIigoWVI1iS3f5l3HnCGirL.jpg"
-    },
-    {
-      "name": "加西亚先生",
-      "url": "https://image.tmdb.org/t/p/w500/kTt6pexAJViaMXS0OsGzC3brS9u.jpg"
-    },
-    {
-      "name": "如果重来一次",
-      "url": "https://image.tmdb.org/t/p/w500/r4RsxyfjWHH9l62fFB891H8fWed.jpg"
-    },
-    {
-      "name": "地球风暴",
-      "url": "https://image.tmdb.org/t/p/w500/kGP72LSNSKnSUIjOB2AeFZkaO68.jpg"
-    },
-    {
-      "name": "旧案寻凶",
-      "url": "https://image.tmdb.org/t/p/w500/rQcCFykOr4z3ahV7cCibQBbw7i1.jpg"
-    },
-    {
-      "name": "老板",
-      "url": "https://image.tmdb.org/t/p/w500/41SlC4xbNhYkuaGCo62fxYfNXQ7.jpg"
-    },
-    {
-      "name": "别接电话：脱衣搜身欺诈案",
-      "url": "https://image.tmdb.org/t/p/w500/t0hkS7QNAUmhqPqgUu0tUsCL1c0.jpg"
-    },
-    {
       "name": "龙珠超：比鲁斯",
       "url": "https://image.tmdb.org/t/p/w500/pXmJoNdWldb43N8P6EdDzDpsb7u.jpg"
     },
@@ -14624,7 +14624,7 @@
     },
     {
       "name": "重生大小姐正在攻略龙帝殿下",
-      "url": "https://image.tmdb.org/t/p/w500/w4NHQXOhfPuXsH8DqUAZCfr1kfS.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/vqeYi0H5LpHt2hKylBvHLO7DMjs.jpg"
     },
     {
       "name": "唯愿来世不相识",
@@ -15132,7 +15132,7 @@
     },
     {
       "name": "重启版孤岛生存大乱斗",
-      "url": "https://image.tmdb.org/t/p/w500/w80XbLlE0slKdFPsZWpZHGI1fl1.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/xtOeHsRgirpqM1VfWdkbbGeVaIs.jpg"
     },
     {
       "name": "拾荒者统治",
@@ -15611,6 +15611,10 @@
       "url": "https://image.tmdb.org/t/p/w500/vNslQo6TikLZLXnHDda3PHJ3CG8.jpg"
     },
     {
+      "name": "反派大小姐莉泽洛特与实况解说",
+      "url": "https://image.tmdb.org/t/p/w500/vBgSLK1IeR3OfjdTWxONA28jwMr.jpg"
+    },
+    {
       "name": "冰剑的魔术师将要统一世界",
       "url": "https://image.tmdb.org/t/p/w500/5hyg5KisTKVfI4YKjZkMnqzx9zY.jpg"
     },
@@ -15953,6 +15957,10 @@
     {
       "name": "兔子武士：宫本兔编年史",
       "url": "https://image.tmdb.org/t/p/w500/vgdhUZZLBGizihMh9LhIAeQDXq9.jpg"
+    },
+    {
+      "name": "最后的召唤师",
+      "url": "https://image.tmdb.org/t/p/w500/4TitqTctGc4UH9AwbFHRfkuFMzt.jpg"
     },
     {
       "name": "杜鹃的婚约",
@@ -16904,7 +16912,7 @@
     },
     {
       "name": "凡人修仙传（2020 · 动漫）",
-      "url": "https://image.tmdb.org/t/p/w500/u1VRjvvCIVwb1MUhoxSAUimhoKZ.jpg"
+      "url": "https://image.tmdb.org/t/p/w500/ernIpey6ZaqAzaZU0T8UUxJdL0m.jpg"
     },
     {
       "name": "蒂格与喵克",
@@ -17011,7 +17019,7 @@
       "url": "https://image.tmdb.org/t/p/w500/6wAQ7O5Bvi3AvhmOS4gaj3fUTg0.jpg"
     },
     {
-      "name": "数码宝贝大冒险：",
+      "name": "数码宝贝大冒险",
       "url": "https://image.tmdb.org/t/p/w500/fnJ9BSCRs9gUKra7zYAhRdqoJX3.jpg"
     },
     {
@@ -17995,14 +18003,6 @@
       "url": "https://image.tmdb.org/t/p/w500/5qveZHKo8RatUbZDzgGG9QEj558.jpg"
     },
     {
-      "name": "卫宫家今天的饭",
-      "url": "https://image.tmdb.org/t/p/w500/rwhySq9j9taoKLEPPo3cE7qqILf.jpg"
-    },
-    {
-      "name": "魔发精灵",
-      "url": "https://image.tmdb.org/t/p/w500/9bvEmd4k6OluWe1oNMd5vhZOMIQ.jpg"
-    },
-    {
       "name": "旺卡的金奖券争夺战",
       "url": "https://image.tmdb.org/t/p/w500/wBOnjSNyaAbBVqT0vkiXaVAr2UN.jpg"
     },
@@ -18573,6 +18573,10 @@
     {
       "name": "史泰龙一家",
       "url": "https://image.tmdb.org/t/p/w500/ixyT8oYgT7tcuq4FLo4skZGhdpH.jpg"
+    },
+    {
+      "name": "赤露与恐惧：挺到最后的人",
+      "url": "https://image.tmdb.org/t/p/w500/5ptDHCxxFUMdVO5WDi0LeICFbDw.jpg"
     },
     {
       "name": "神级收藏家：点石成金拍卖行",
@@ -19199,7 +19203,7 @@
       "url": "https://image.tmdb.org/t/p/w500/1Q5qCrqFW0RuenqCEVJnUxlbUzv.jpg"
     },
     {
-      "name": "寰球神奇度假屋",
+      "name": "环球神奇度假屋",
       "url": "https://image.tmdb.org/t/p/w500/8BVUyg7Gh1EixUdmH8hxCwQM26j.jpg"
     },
     {
@@ -19237,6 +19241,10 @@
     {
       "name": "Ghost Brothers: Lights Out",
       "url": "https://image.tmdb.org/t/p/w500/jOVBzuV3HMyMVCopfT9bgNRhJ3e.jpg"
+    },
+    {
+      "name": "İlginç Bazı Olaylar",
+      "url": "https://image.tmdb.org/t/p/w500/flVCSLaAGjCCm8Cp7yBwNtWh7je.jpg"
     },
     {
       "name": "The Game of Thrones Reunion Hosted by Conan O'Brien",
@@ -19993,14 +20001,6 @@
     {
       "name": "戈登，吉诺和弗莱德的公路之旅",
       "url": "https://image.tmdb.org/t/p/w500/wnDIhtrXrzGMfrQt2CzAKZluNVr.jpg"
-    },
-    {
-      "name": "Dancing with the Stars: Juniors",
-      "url": "https://image.tmdb.org/t/p/w500/y9iDagDGZwpqewFaj3CyUrLNgxm.jpg"
-    },
-    {
-      "name": "变装舞后阿莉莎·爱德华兹",
-      "url": "https://image.tmdb.org/t/p/w500/lHADimjTu8I7A57hW3wAUWzOcUq.jpg"
     }
   ]
 }
